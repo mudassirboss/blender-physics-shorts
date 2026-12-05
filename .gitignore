@@ -1,0 +1,9 @@
+# Build output
+*.blend
+*.blend1
+frames/
+tests/
+sound.wav
+short.mp4
+counter.cmd
+__pycache__/

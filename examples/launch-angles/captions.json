@@ -1,0 +1,8 @@
+{
+  "captions": [
+    { "lines": ["Same speed, five angles.", "Which goes farthest?"], "from": 0.0, "to": 3.4 },
+    { "lines": ["45° goes the farthest."], "from": 5.8, "to": 8.0 },
+    { "lines": ["30° and 60° land on the same", "line. So do 15° and 75°."], "from": 8.3, "to": 12.0, "size": 66 },
+    { "lines": ["Any two angles that add up", "to 90° land together."], "from": 12.3, "to": 15.8 }
+  ]
+}
