@@ -47,7 +47,7 @@ blender -b --factory-startup -P pendulum_wave.py -- --build pendulum_wave.blend 
 blender -b pendulum_wave.blend -P ..\..\lib\gpu.py -a
 
 # 3. Add captions and sound
-powershell -File ..\..\lib\make_short.ps1 -Folder .
+powershell -ExecutionPolicy Bypass -File ..\..\lib\make_short.ps1 -Folder .
 ```
 
 Step 1 writes `pendulum_wave.blend`, `sound.wav` and a test image. Step 3 writes `short.mp4`.
